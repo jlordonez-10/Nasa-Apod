@@ -1,0 +1,49 @@
+body {
+    background-color: rgb(20, 20, 20);
+    color: white;
+}
+
+.container {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h2 {
+    font-size: 24;
+}
+
+#content {
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+}
+
+h3 {
+    align-self: center;
+}
+
+img,
+iframe {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+button {
+    background-color: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 10px;
+    font-weight: bold;
+    padding: 10px 10px;
+}
+
+button:hover {
+    background-color: rgb(255, 54, 54);
+}
